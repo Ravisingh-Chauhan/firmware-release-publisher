@@ -16,8 +16,11 @@ distribution-gateway/data/*.json
 distribution-gateway/data/*.db
 !distribution-gateway/data/.gitkeep
 
-# Note: build-time signing keys are generated inside the image, not in this tree,
-# so there is nothing to ignore here.
+# Signing keys are generated at build time and must never be committed.
+keys/
+
+# npm lockfiles are not shipped by the task; keep the tree matching upstream.
+package-lock.json
 
 # Logs and OS noise
 *.log
